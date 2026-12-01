@@ -1,6 +1,6 @@
 # OS Resource Studio
 
-**Name:** Divesh Kinha · **Roll No:** 2401010077 · **Program:** B.Tech CSE Core
+**Name:** Prince Rana · **Roll No:** 2401010150 · **Program:** B.Tech CSE Core
 
 An interactive, academic-styled Operating Systems Resource Management Studio built with **Python**, **Streamlit**, and **Plotly**. It unifies four core OS subsystems—**CPU Scheduling**, **Contiguous Memory Allocation**, **Deadlock Avoidance (Banker's Algorithm)**, and **Disk Head Scheduling**—into a single, reproducible workbench driven by a shared JSON workload contract.
 
@@ -21,15 +21,6 @@ An interactive, academic-styled Operating Systems Resource Management Studio bui
 5. [Unified JSON Input Contract](#unified-json-input-contract)
 6. [Visualization Engine (`utils/charts.py`)](#visualization-engine-utilschartspy)
 7. [Automated Testing (`tests/test_core.py`)](#automated-testing-teststest_corepy)
-
----
-
-## Features & Design System
-
-The interface is styled after a printed academic lab report:
-- **Color Palette:** Warm paper-white canvas (`#FBFAF7`), pure white panels (`#FFFFFF`), ink-black headings (`#1A1A1A`), hairline rules (`#DAD5C9`), and an academic navy accent (`#1F4E79`). Semantic callouts use moss green (`#3F6B4F`), ochre (`#8C5A1B`), and brick red (`#8C2F1B`).
-- **Typography:** `Source Serif 4` for headings and metric values, `Inter` for body prose, and `IBM Plex Mono` (`tabular-nums`) for labels, tables, and chart axes.
-- **Print-Safe Charts:** All Plotly figures use white backgrounds, hairline grids (`#E7E2D8`), direct annotations, and a muted 8-color categorical palette with `#B9B2A3` reserved for idle/free segments.
 
 ---
 
@@ -96,17 +87,6 @@ streamlit run app.py
 ```
 
 Once started, open **http://localhost:8501** in your browser.
-
----
-
-## Studio Pages & Modules
-
-### 1. Overview
-Provides an integrated executive summary across all four subsystems on the active dataset:
-- **4 Top-Ruled Stat Blocks:** Lowest CPU Avg Wait, Best Memory Fit (allocated requests & utilization %), Banker's Safety State (`SAFE` / `UNSAFE` with sequence or unfinished processes), and Lowest Disk Seek movement.
-- **Hero Execution Trace:** Full-width interactive CPU Gantt chart with a policy selector (`FCFS`, `SJF`, `Priority`, `RR`).
-- **Subsystem Snapshots:** Side-by-side Memory Utilization and Disk Head Movement comparison charts.
-- **Preset Switcher & Export:** Switch between curated workloads or download the complete computed `analysis.json`.
 
 ---
 
